@@ -1750,5 +1750,12 @@
  "Werkzeugspitzen-Nachführung aus": "Tool centre point control off",
  "Spindel rechts + Kühlmittel ein": "Spindle clockwise + coolant on",
  "Funktion des Maschinenherstellers": "Machine builder function",
- "FUNCTION TCPM … / FUNCTION RESET TCPM": "FUNCTION TCPM … / FUNCTION RESET TCPM"
+ "FUNCTION TCPM … / FUNCTION RESET TCPM": "FUNCTION TCPM … / FUNCTION RESET TCPM",
+ "FERTIGUNG": "TILLVERKA",
+ "Fertigung": "Tillverka",
+ "{0} – Fertigung": "{0} – Tillverka",
+ "Oben auf FERTIGUNG wechseln für CAM.": "Switch to TILLVERKA at the top for CAM.",
+ "Oben links den Arbeitsbereich „Fertigung“ wählen.": "Choose the “Tillverka” workspace at the top left.",
+ "Externer NC-Editor nicht gefunden: {0} (Einstellungen → Fertigung → NC-Editor)": "External NC editor not found: {0} (Settings → Tillverka → NC editor)",
+ "Programm im externen NC-Editor öffnen, z. B. CIMCO Edit (Einstellungen → Fertigung → NC-Editor)": "Open the program in the external NC editor, e.g. CIMCO Edit (Settings → Tillverka → NC editor)"
 }
